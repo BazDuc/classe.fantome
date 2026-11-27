@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classe fantôme — Choisir un élève</title>
+  <style>
+    :root { --bg:#f6f4ef; --surface:#fff; --ink:#1b2430; --muted:#5b6675; --border:#e2ddd3; --accent:#1f5c68; --accent-soft:#e6f1f3; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:900px; margin:40px auto; padding:0 20px; }
+    h1 { font-size:1.6rem; margin:0 0 8px; }
+    .lead { color:var(--muted); margin:0 0 28px; }
+    .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+    @media (max-width:720px){ .grid{ grid-template-columns:1fr; } }
+    a.card { display:block; text-decoration:none; color:inherit; background:var(--surface); border:1.5px solid var(--border); border-radius:14px; padding:24px 18px; text-align:center; box-shadow:0 8px 24px rgba(27,36,48,.06); transition:transform .15s, border-color .15s; }
+    a.card:hover, a.card:focus { border-color:var(--accent); transform:translateY(-3px); outline:none; }
+    .icon { font-size:2.2rem; }
+    .name { font-weight:700; font-size:1.15rem; margin:8px 0 2px; }
+    .sub { color:var(--muted); font-size:.9rem; }
+    .go { display:inline-block; margin-top:14px; background:var(--accent); color:#fff; padding:8px 16px; border-radius:10px; font-weight:600; font-size:.9rem; }
+    .box { margin-top:28px; background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:18px 22px; font-size:.95rem; }
+    .box h2 { font-size:1rem; margin:0 0 8px; color:var(--accent); }
+    .box ol { margin:0; padding-left:20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>🎓 La classe fantôme</h1>
+    <p class="lead">Ouvrez l'élève indiqué par votre formateur. Son dossier ne vous a pas été transmis : à vous de découvrir son besoin particulier et d'adapter votre posture.</p>
+    <div class="grid">
+      <a class="card" href="lucas.html"><div class="icon">🎒</div><div class="name">Lucas</div><div class="sub">Élève de 4e</div><span class="go">Commencer la séance</span></a>
+      <a class="card" href="ines.html"><div class="icon">📘</div><div class="name">Inès</div><div class="sub">Élève de 5e</div><span class="go">Commencer la séance</span></a>
+      <a class="card" href="maya.html"><div class="icon">✏️</div><div class="name">Maya</div><div class="sub">Élève de 5e</div><span class="go">Commencer la séance</span></a>
+    </div>
+    <div class="box">
+      <h2>Mode d'emploi</h2>
+      <ol>
+        <li>À la première ouverture, saisissez la clé API (elle sert ensuite pour les trois élèves sur cet appareil).</li>
+        <li>Indiquez votre discipline et la notion du jour, puis faites cours.</li>
+        <li>Observez les didascalies <em>[en italique]</em> et la copie 📝 de l'élève.</li>
+        <li>Pour terminer, écrivez ou cliquez sur <strong>FIN DE SÉANCE</strong> : vous recevez le bilan.</li>
+      </ol>
+    </div>
+  </main>
+</body>
+</html>
